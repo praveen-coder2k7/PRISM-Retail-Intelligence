@@ -1,0 +1,1 @@
+Fixed-horizon validation-only experiment. Validation uses one March 4 origin and full_horizon predictors. Test dates and targets are intentionally excluded. Reproduce by loading data only through 2026-03-18, running the fixed-horizon evaluator, and comparing the recorded key audit and checksums.

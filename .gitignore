@@ -1,0 +1,28 @@
+# Node / Vite build outputs
+node_modules/
+dist/
+
+# Python caches & virtual environments
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+
+# Environment & secret files
+.env
+.env*
+
+# OS & editor generated files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Unlicensed / duplicate reference & dataset files (do not publish until licensed)
+data/retail_pricing_demand_100k.csv
+references/capstone_evaluation.pdf
+references/PRISM-Retail-Category-Showcase.mp4

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 96" role="img" aria-labelledby="title desc">
+  <title id="title">PRISM</title>
+  <desc id="desc">Geometric prism mark and PRISM wordmark</desc>
+  <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+    <path d="M16 76 45 18l29 58Z" stroke="#F8F7F2" stroke-width="7"/>
+    <path d="M19 76h52" stroke="#D7FF42" stroke-width="7"/>
+    <path d="m45 18 12 24" stroke="#D7FF42" stroke-width="7"/>
+    <path d="M76 47h23" stroke="#D7FF42" stroke-width="7"/>
+    <path d="M76 56h31" stroke="#B9C0B7" stroke-width="5"/>
+    <path d="M76 65h23" stroke="#F8F7F2" stroke-width="4"/>
+  </g>
+  <text x="124" y="65" fill="#F8F7F2" font-family="Arial, Helvetica, sans-serif" font-size="50" font-weight="700" letter-spacing="7">PRISM</text>
+</svg>

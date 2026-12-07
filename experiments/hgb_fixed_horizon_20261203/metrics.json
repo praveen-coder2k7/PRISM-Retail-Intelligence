@@ -1,0 +1,1054 @@
+{
+  "training": {
+    "forecast_mode": "fixed_horizon",
+    "forecast_days": 14,
+    "training_origins": [
+      "2026-01-15",
+      "2026-01-22",
+      "2026-01-29",
+      "2026-02-05",
+      "2026-02-12",
+      "2026-02-18"
+    ],
+    "training_end": "2026-03-04",
+    "rows": 161280,
+    "unique_target_rows": 92160,
+    "unique_target_dates": 48,
+    "date_multiplicity": {
+      "2026-01-16": 1,
+      "2026-01-17": 1,
+      "2026-01-18": 1,
+      "2026-01-19": 1,
+      "2026-01-20": 1,
+      "2026-01-21": 1,
+      "2026-01-22": 1,
+      "2026-01-23": 2,
+      "2026-01-24": 2,
+      "2026-01-25": 2,
+      "2026-01-26": 2,
+      "2026-01-27": 2,
+      "2026-01-28": 2,
+      "2026-01-29": 2,
+      "2026-01-30": 2,
+      "2026-01-31": 2,
+      "2026-02-01": 2,
+      "2026-02-02": 2,
+      "2026-02-03": 2,
+      "2026-02-04": 2,
+      "2026-02-05": 2,
+      "2026-02-06": 2,
+      "2026-02-07": 2,
+      "2026-02-08": 2,
+      "2026-02-09": 2,
+      "2026-02-10": 2,
+      "2026-02-11": 2,
+      "2026-02-12": 2,
+      "2026-02-13": 2,
+      "2026-02-14": 2,
+      "2026-02-15": 2,
+      "2026-02-16": 2,
+      "2026-02-17": 2,
+      "2026-02-18": 2,
+      "2026-02-19": 3,
+      "2026-02-20": 2,
+      "2026-02-21": 2,
+      "2026-02-22": 2,
+      "2026-02-23": 2,
+      "2026-02-24": 2,
+      "2026-02-25": 2,
+      "2026-02-26": 2,
+      "2026-02-27": 1,
+      "2026-02-28": 1,
+      "2026-03-01": 1,
+      "2026-03-02": 1,
+      "2026-03-03": 1,
+      "2026-03-04": 1
+    },
+    "date_weight_totals": {
+      "2026-01-16": 1920.0,
+      "2026-01-17": 1920.0,
+      "2026-01-18": 1920.0,
+      "2026-01-19": 1920.0,
+      "2026-01-20": 1920.0,
+      "2026-01-21": 1920.0,
+      "2026-01-22": 1920.0,
+      "2026-01-23": 1920.0,
+      "2026-01-24": 1920.0,
+      "2026-01-25": 1920.0,
+      "2026-01-26": 1920.0,
+      "2026-01-27": 1920.0,
+      "2026-01-28": 1920.0,
+      "2026-01-29": 1920.0,
+      "2026-01-30": 1920.0,
+      "2026-01-31": 1920.0,
+      "2026-02-01": 1920.0,
+      "2026-02-02": 1920.0,
+      "2026-02-03": 1920.0,
+      "2026-02-04": 1920.0,
+      "2026-02-05": 1920.0,
+      "2026-02-06": 1920.0,
+      "2026-02-07": 1920.0,
+      "2026-02-08": 1920.0,
+      "2026-02-09": 1920.0,
+      "2026-02-10": 1920.0,
+      "2026-02-11": 1920.0,
+      "2026-02-12": 1920.0,
+      "2026-02-13": 1920.0,
+      "2026-02-14": 1920.0,
+      "2026-02-15": 1920.0,
+      "2026-02-16": 1920.0,
+      "2026-02-17": 1920.0,
+      "2026-02-18": 1920.0,
+      "2026-02-19": 1920.0,
+      "2026-02-20": 1920.0,
+      "2026-02-21": 1920.0,
+      "2026-02-22": 1920.0,
+      "2026-02-23": 1920.0,
+      "2026-02-24": 1920.0,
+      "2026-02-25": 1920.0,
+      "2026-02-26": 1920.0,
+      "2026-02-27": 1920.0,
+      "2026-02-28": 1920.0,
+      "2026-03-01": 1920.0,
+      "2026-03-02": 1920.0,
+      "2026-03-03": 1920.0,
+      "2026-03-04": 1920.0
+    },
+    "overlap_note": "Overlapping windows are not independent observations; inverse date multiplicity weights equalize target-date aggregate weight."
+  },
+  "validation_rows": 26880,
+  "metrics": {
+    "overall": {
+      "hgb": {
+        "rows_scored": 26880,
+        "mae": 8.476683205340402,
+        "rmse": 10.563969750329365,
+        "wape": 62.98917009723996,
+        "wape_status": "ok",
+        "r2": -0.7555918366342467
+      },
+      "previous_day_exact": {
+        "rows_scored": 26880,
+        "mae": 8.811784617845706,
+        "rmse": 10.9556175432656,
+        "wape": 65.47926667874532,
+        "wape_status": "ok",
+        "r2": -0.8881782053980314
+      },
+      "previous_week_exact": {
+        "rows_scored": 26880,
+        "mae": 8.857401197346269,
+        "rmse": 11.043862915913564,
+        "wape": 65.8182377616336,
+        "wape_status": "ok",
+        "r2": -0.9187185280440129
+      },
+      "history_only_fallback": {
+        "rows_scored": 26880,
+        "mae": 8.807680627904693,
+        "rmse": 10.946547755227316,
+        "wape": 65.44877044404954,
+        "wape_status": "ok",
+        "r2": -0.8850531807662689
+      },
+      "origin_carry_forward": {
+        "rows_scored": 26880,
+        "mae": 8.968191964285714,
+        "rmse": 11.298824277752257,
+        "wape": 66.64151005987826,
+        "wape_status": "ok",
+        "r2": -1.0083331816282373
+      },
+      "same_weekday_seasonal_naive": {
+        "rows_scored": 26880,
+        "mae": 9.06938526582718,
+        "rmse": 11.479233225212042,
+        "wape": 67.39346479607518,
+        "wape_status": "ok",
+        "r2": -1.0729795321360607
+      }
+    },
+    "days_1_7": {
+      "hgb": {
+        "rows_scored": 13440,
+        "mae": 8.490531414674505,
+        "rmse": 10.636634108746286,
+        "wape": 60.15019646161589,
+        "wape_status": "ok",
+        "r2": -0.7776564396644063
+      },
+      "previous_day_exact": {
+        "rows_scored": 13440,
+        "mae": 8.77780731671592,
+        "rmse": 10.966914104384434,
+        "wape": 62.18536965661918,
+        "wape_status": "ok",
+        "r2": -0.8897670577264671
+      },
+      "previous_week_exact": {
+        "rows_scored": 13440,
+        "mae": 8.869040475717046,
+        "rmse": 11.142527077611701,
+        "wape": 62.83170051268869,
+        "wape_status": "ok",
+        "r2": -0.9507732264991136
+      },
+      "history_only_fallback": {
+        "rows_scored": 13440,
+        "mae": 8.769599336833895,
+        "rmse": 10.948785730813837,
+        "wape": 62.127221164099225,
+        "wape_status": "ok",
+        "r2": -0.8835246292389263
+      },
+      "origin_carry_forward": {
+        "rows_scored": 13440,
+        "mae": 8.988318452380952,
+        "rmse": 11.313678904633225,
+        "wape": 63.676711664461585,
+        "wape_status": "ok",
+        "r2": -1.0111621534853539
+      },
+      "same_weekday_seasonal_naive": {
+        "rows_scored": 13440,
+        "mae": 9.083943175103922,
+        "rmse": 11.504393314760076,
+        "wape": 64.3541540502742,
+        "wape_status": "ok",
+        "r2": -1.079537863567066
+      }
+    },
+    "days_8_14": {
+      "hgb": {
+        "rows_scored": 13440,
+        "mae": 8.4628349960063,
+        "rmse": 10.490802095569375,
+        "wape": 66.12012623245109,
+        "wape_status": "ok",
+        "r2": -0.757456637393972
+      },
+      "previous_day_exact": {
+        "rows_scored": 13440,
+        "mae": 8.84576191897549,
+        "rmse": 10.94430932200254,
+        "wape": 69.1119341191079,
+        "wape_status": "ok",
+        "r2": -0.9126871839507174
+      },
+      "previous_week_exact": {
+        "rows_scored": 13440,
+        "mae": 8.84576191897549,
+        "rmse": 10.94430932200254,
+        "wape": 69.1119341191079,
+        "wape_status": "ok",
+        "r2": -0.9126871839507174
+      },
+      "history_only_fallback": {
+        "rows_scored": 13440,
+        "mae": 8.84576191897549,
+        "rmse": 10.94430932200254,
+        "wape": 69.1119341191079,
+        "wape_status": "ok",
+        "r2": -0.9126871839507174
+      },
+      "origin_carry_forward": {
+        "rows_scored": 13440,
+        "mae": 8.948065476190477,
+        "rmse": 11.283950095684789,
+        "wape": 69.91123176821435,
+        "wape_status": "ok",
+        "r2": -1.0332442049082688
+      },
+      "same_weekday_seasonal_naive": {
+        "rows_scored": 13440,
+        "mae": 9.054827356550437,
+        "rmse": 11.454017868718728,
+        "wape": 70.74536229416051,
+        "wape_status": "ok",
+        "r2": -1.0949947655138517
+      }
+    },
+    "per_day": {
+      "1": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 9.350511061668835,
+          "rmse": 11.43060411680516,
+          "wape": 66.23005584684458,
+          "wape_status": "ok",
+          "r2": -0.7164156523759495
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 9.629152819075282,
+          "rmse": 11.817977344221715,
+          "wape": 68.20368691712304,
+          "wape_status": "ok",
+          "r2": -0.834722575532709
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 9.746216353641126,
+          "rmse": 12.029234232447907,
+          "wape": 69.03285276493511,
+          "wape_status": "ok",
+          "r2": -0.9009034622862329
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 9.571696959901114,
+          "rmse": 11.699722926327063,
+          "wape": 67.7967246947657,
+          "wape_status": "ok",
+          "r2": -0.7981886512515466
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.949479166666666,
+          "rmse": 11.289398603704864,
+          "wape": 63.38953037960674,
+          "wape_status": "ok",
+          "r2": -0.6742708393976617
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.207016604406848,
+          "rmse": 11.77545393190025,
+          "wape": 65.21367868248478,
+          "wape_status": "ok",
+          "r2": -0.8215429426668617
+        }
+      },
+      "2": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 9.032702645830788,
+          "rmse": 11.293853482494894,
+          "wape": 55.422437300252824,
+          "wape_status": "ok",
+          "r2": -0.8812909525811576
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 9.179697412529105,
+          "rmse": 11.432273390160454,
+          "wape": 56.324360961446644,
+          "wape_status": "ok",
+          "r2": -0.9276885669005814
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 9.361430255807788,
+          "rmse": 11.688222413715323,
+          "wape": 57.439428899242465,
+          "wape_status": "ok",
+          "r2": -1.0149700844165395
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 9.179697412529105,
+          "rmse": 11.432273390160454,
+          "wape": 56.324360961446644,
+          "wape_status": "ok",
+          "r2": -0.9276885669005814
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.55625,
+          "rmse": 11.942134789615018,
+          "wape": 58.63479483574076,
+          "wape_status": "ok",
+          "r2": -1.1034665292795864
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.634447701872936,
+          "rmse": 11.965948292264144,
+          "wape": 59.11459666239306,
+          "wape_status": "ok",
+          "r2": -1.111863829953482
+        }
+      },
+      "3": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 7.954968235569493,
+          "rmse": 10.096747524968988,
+          "wape": 54.8993171068381,
+          "wape_status": "ok",
+          "r2": -0.7951265072130231
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.17118500231871,
+          "rmse": 10.339973737881152,
+          "wape": 56.39148558445751,
+          "wape_status": "ok",
+          "r2": -0.8826558496887249
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.348628001241858,
+          "rmse": 10.603610781556396,
+          "wape": 57.61606614566107,
+          "wape_status": "ok",
+          "r2": -0.979883437986288
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.17118500231871,
+          "rmse": 10.339973737881152,
+          "wape": 56.39148558445751,
+          "wape_status": "ok",
+          "r2": -0.8826558496887249
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.894270833333334,
+          "rmse": 10.99519307849268,
+          "wape": 61.38169009021962,
+          "wape_status": "ok",
+          "r2": -1.1288143389471919
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.00583268995404,
+          "rmse": 11.18767027469813,
+          "wape": 62.15160765145665,
+          "wape_status": "ok",
+          "r2": -1.203998949470067
+        }
+      },
+      "4": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.181593987112617,
+          "rmse": 10.32246567137224,
+          "wape": 61.185091747511976,
+          "wape_status": "ok",
+          "r2": -0.7668320319757203
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.536467441732501,
+          "rmse": 10.704195164708368,
+          "wape": 63.83897128661838,
+          "wape_status": "ok",
+          "r2": -0.8999247808929784
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.479791999973449,
+          "rmse": 10.706371781269306,
+          "wape": 63.41513063780098,
+          "wape_status": "ok",
+          "r2": -0.9006975299190982
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.536467441732501,
+          "rmse": 10.704195164708368,
+          "wape": 63.83897128661838,
+          "wape_status": "ok",
+          "r2": -0.8999247808929784
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.06875,
+          "rmse": 11.450755069717745,
+          "wape": 67.81958401495677,
+          "wape_status": "ok",
+          "r2": -1.1741856263335984
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.034082013762285,
+          "rmse": 11.464950220351248,
+          "wape": 67.56032354297572,
+          "wape_status": "ok",
+          "r2": -1.1795795103481677
+        }
+      },
+      "5": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.039642804560135,
+          "rmse": 10.05156317089565,
+          "wape": 59.2397980763536,
+          "wape_status": "ok",
+          "r2": -0.6882626203455557
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.402884536848186,
+          "rmse": 10.465665609379634,
+          "wape": 61.91633077771238,
+          "wape_status": "ok",
+          "r2": -0.8302335025815353
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.453022255131058,
+          "rmse": 10.599302620543947,
+          "wape": 62.285768622065596,
+          "wape_status": "ok",
+          "r2": -0.8772727488796339
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.402884536848186,
+          "rmse": 10.465665609379634,
+          "wape": 61.91633077771238,
+          "wape_status": "ok",
+          "r2": -0.8302335025815353
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.827083333333333,
+          "rmse": 11.065571607467913,
+          "wape": 65.04202325670644,
+          "wape_status": "ok",
+          "r2": -1.0460700483881968
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.750536515202771,
+          "rmse": 11.144635978846118,
+          "wape": 64.47799097819903,
+          "wape_status": "ok",
+          "r2": -1.075413164495708
+        }
+      },
+      "6": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.313035837269696,
+          "rmse": 10.413351978760645,
+          "wape": 60.012892192652345,
+          "wape_status": "ok",
+          "r2": -1.0504311995209616
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.671887706815406,
+          "rmse": 10.81787346082151,
+          "wape": 62.603490739530685,
+          "wape_status": "ok",
+          "r2": -1.2128292295823178
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.752985417652962,
+          "rmse": 11.013826405776879,
+          "wape": 63.18894571324142,
+          "wape_status": "ok",
+          "r2": -1.2937208345458866
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.671887706815406,
+          "rmse": 10.81787346082151,
+          "wape": 62.603490739530685,
+          "wape_status": "ok",
+          "r2": -1.2128292295823178
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.6078125,
+          "rmse": 11.032079170914852,
+          "wape": 62.14092344713491,
+          "wape_status": "ok",
+          "r2": -1.3013297141791176
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.764614904844889,
+          "rmse": 11.273737335452877,
+          "wape": 63.27290050121142,
+          "wape_status": "ok",
+          "r2": -1.4032554142603306
+        }
+      },
+      "7": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.561265330709979,
+          "rmse": 10.760419576045317,
+          "wape": 65.31681409426672,
+          "wape_status": "ok",
+          "r2": -0.7834492074681141
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.853376297692243,
+          "rmse": 11.113036378451175,
+          "wape": 67.5454283222169,
+          "wape_status": "ok",
+          "r2": -0.9022509312467673
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.941209046571082,
+          "rmse": 11.272169349847411,
+          "wape": 68.21553432971659,
+          "wape_status": "ok",
+          "r2": -0.9571194954307152
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.853376297692243,
+          "rmse": 11.113036378451175,
+          "wape": 67.5454283222169,
+          "wape_status": "ok",
+          "r2": -0.9022509312467673
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.014583333333333,
+          "rmse": 11.39133442578173,
+          "wape": 68.77533179686878,
+          "wape_status": "ok",
+          "r2": -0.998718063374854
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.191071795683687,
+          "rmse": 11.692010546059135,
+          "wape": 70.1218224895203,
+          "wape_status": "ok",
+          "r2": -1.1056235545250348
+        }
+      },
+      "8": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.416427774838834,
+          "rmse": 10.41363017929012,
+          "wape": 69.15539576193162,
+          "wape_status": "ok",
+          "r2": -1.0269591185620128
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.822346645927826,
+          "rmse": 10.904420060943503,
+          "wape": 72.4907157965568,
+          "wape_status": "ok",
+          "r2": -1.2225208035561255
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.822346645927826,
+          "rmse": 10.904420060943503,
+          "wape": 72.4907157965568,
+          "wape_status": "ok",
+          "r2": -1.2225208035561255
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.822346645927826,
+          "rmse": 10.904420060943503,
+          "wape": 72.4907157965568,
+          "wape_status": "ok",
+          "r2": -1.2225208035561255
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.546875,
+          "rmse": 10.839405349618279,
+          "wape": 70.22724354859417,
+          "wape_status": "ok",
+          "r2": -1.1960974290920077
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.753884957947015,
+          "rmse": 11.123818024923088,
+          "wape": 71.92818555765939,
+          "wape_status": "ok",
+          "r2": -1.3128551784089395
+        }
+      },
+      "9": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.827070640303521,
+          "rmse": 10.901525589565722,
+          "wape": 63.09745208258659,
+          "wape_status": "ok",
+          "r2": -0.6166196444906364
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 9.071011785001149,
+          "rmse": 11.198737284880213,
+          "wape": 64.84118625168355,
+          "wape_status": "ok",
+          "r2": -0.7059700708479353
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 9.071011785001149,
+          "rmse": 11.198737284880213,
+          "wape": 64.84118625168355,
+          "wape_status": "ok",
+          "r2": -0.7059700708479353
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 9.071011785001149,
+          "rmse": 11.198737284880213,
+          "wape": 64.84118625168355,
+          "wape_status": "ok",
+          "r2": -0.7059700708479353
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.292708333333334,
+          "rmse": 11.728748512380452,
+          "wape": 66.4259121370067,
+          "wape_status": "ok",
+          "r2": -0.8712708107072509
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.413509308223496,
+          "rmse": 11.915736999981824,
+          "wape": 67.28941873339208,
+          "wape_status": "ok",
+          "r2": -0.9314128336823331
+        }
+      },
+      "10": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.903826061551884,
+          "rmse": 11.166976011139424,
+          "wape": 61.190300086547424,
+          "wape_status": "ok",
+          "r2": -0.6363105884803824
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 9.154711396126862,
+          "rmse": 11.439158477313724,
+          "wape": 62.914474481221184,
+          "wape_status": "ok",
+          "r2": -0.717049153449298
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 9.154711396126862,
+          "rmse": 11.439158477313724,
+          "wape": 62.914474481221184,
+          "wape_status": "ok",
+          "r2": -0.717049153449298
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 9.154711396126862,
+          "rmse": 11.439158477313724,
+          "wape": 62.914474481221184,
+          "wape_status": "ok",
+          "r2": -0.717049153449298
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.460416666666667,
+          "rmse": 11.92533193108966,
+          "wape": 65.0153912234233,
+          "wape_status": "ok",
+          "r2": -0.8661026365847269
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.619514201211057,
+          "rmse": 12.120839788088128,
+          "wape": 66.10876679191506,
+          "wape_status": "ok",
+          "r2": -0.927791210965973
+        }
+      },
+      "11": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 7.889575629022138,
+          "rmse": 9.75336530191541,
+          "wape": 72.00297180208435,
+          "wape_status": "ok",
+          "r2": -1.1373982399709703
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.461326691533445,
+          "rmse": 10.447064020056363,
+          "wape": 77.2209679995447,
+          "wape_status": "ok",
+          "r2": -1.4522513285864882
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.461326691533445,
+          "rmse": 10.447064020056363,
+          "wape": 77.2209679995447,
+          "wape_status": "ok",
+          "r2": -1.4522513285864882
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.461326691533445,
+          "rmse": 10.447064020056363,
+          "wape": 77.2209679995447,
+          "wape_status": "ok",
+          "r2": -1.4522513285864882
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.309895833333334,
+          "rmse": 10.472110778953146,
+          "wape": 75.83895807586273,
+          "wape_status": "ok",
+          "r2": -1.4640239329847948
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.28698068622109,
+          "rmse": 10.530267730600611,
+          "wape": 75.62982658781488,
+          "wape_status": "ok",
+          "r2": -1.491467880618646
+        }
+      },
+      "12": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.407655692326168,
+          "rmse": 10.412516786813342,
+          "wape": 70.43676991563943,
+          "wape_status": "ok",
+          "r2": -0.8279818579296858
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.851004825310797,
+          "rmse": 10.951243352129467,
+          "wape": 74.15101345927538,
+          "wape_status": "ok",
+          "r2": -1.022028681078912
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.851004825310797,
+          "rmse": 10.951243352129467,
+          "wape": 74.15101345927538,
+          "wape_status": "ok",
+          "r2": -1.022028681078912
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.851004825310797,
+          "rmse": 10.951243352129467,
+          "wape": 74.15101345927538,
+          "wape_status": "ok",
+          "r2": -1.022028681078912
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 9.314583333333333,
+          "rmse": 11.711995275499957,
+          "wape": 78.03473252465312,
+          "wape_status": "ok",
+          "r2": -1.3127155959821781
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 9.456795189609291,
+          "rmse": 11.936804039859613,
+          "wape": 79.22613999498141,
+          "wape_status": "ok",
+          "r2": -1.4023516617267666
+        }
+      },
+      "13": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 7.870662914844164,
+          "rmse": 9.822365717596687,
+          "wape": 65.36756119258065,
+          "wape_status": "ok",
+          "r2": -0.8262995327299494
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 8.309484143475748,
+          "rmse": 10.354053405023713,
+          "wape": 69.01206659517881,
+          "wape_status": "ok",
+          "r2": -1.029367069878759
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 8.309484143475748,
+          "rmse": 10.354053405023713,
+          "wape": 69.01206659517881,
+          "wape_status": "ok",
+          "r2": -1.029367069878759
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 8.309484143475748,
+          "rmse": 10.354053405023713,
+          "wape": 69.01206659517881,
+          "wape_status": "ok",
+          "r2": -1.029367069878759
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.744270833333333,
+          "rmse": 10.975185078166108,
+          "wape": 72.62306427891686,
+          "wape_status": "ok",
+          "r2": -1.2801504971496946
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.860899120371876,
+          "rmse": 11.17969588642861,
+          "wape": 73.59168747778355,
+          "wape_status": "ok",
+          "r2": -1.3659185387391046
+        }
+      },
+      "14": {
+        "hgb": {
+          "rows_scored": 1920,
+          "mae": 8.924626259157398,
+          "rmse": 10.880380714661698,
+          "wape": 63.980593001203054,
+          "wape_status": "ok",
+          "r2": -0.7518575504411653
+        },
+        "previous_day_exact": {
+          "rows_scored": 1920,
+          "mae": 9.250447945452617,
+          "rmse": 11.269232712502259,
+          "wape": 66.31640674807343,
+          "wape_status": "ok",
+          "r2": -0.8793137870285297
+        },
+        "previous_week_exact": {
+          "rows_scored": 1920,
+          "mae": 9.250447945452617,
+          "rmse": 11.269232712502259,
+          "wape": 66.31640674807343,
+          "wape_status": "ok",
+          "r2": -0.8793137870285297
+        },
+        "history_only_fallback": {
+          "rows_scored": 1920,
+          "mae": 9.250447945452617,
+          "rmse": 11.269232712502259,
+          "wape": 66.31640674807343,
+          "wape_status": "ok",
+          "r2": -0.8793137870285297
+        },
+        "origin_carry_forward": {
+          "rows_scored": 1920,
+          "mae": 8.967708333333333,
+          "rmse": 11.25754376703314,
+          "wape": 64.2894481368083,
+          "wape_status": "ok",
+          "r2": -0.8754171945517679
+        },
+        "same_weekday_seasonal_naive": {
+          "rows_scored": 1920,
+          "mae": 8.992208032269238,
+          "rmse": 11.285538321608284,
+          "wape": 64.4650863339442,
+          "wape_status": "ok",
+          "r2": -0.8847561318499699
+        }
+      }
+    }
+  },
+  "key_audit": {
+    "actual_validation_key_count": 26880,
+    "methods": {
+      "hgb": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      },
+      "previous_day_exact": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      },
+      "previous_week_exact": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      },
+      "origin_carry_forward": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      },
+      "same_weekday_seasonal_naive": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      },
+      "history_only_fallback": {
+        "key_count": 26880,
+        "duplicate_key_count": 0,
+        "missing_keys": 0,
+        "unexpected_keys": 0,
+        "excluded_rows": 0,
+        "reason": null
+      }
+    },
+    "all_methods_identical": true
+  },
+  "excluded_rows": 0,
+  "config": {
+    "forecast_mode": "fixed_horizon",
+    "forecast_origin": "2026-03-04",
+    "forecast_days": 14,
+    "model_config": {
+      "loss": "squared_error",
+      "learning_rate": 0.08,
+      "max_iter": 250,
+      "max_leaf_nodes": 31,
+      "min_samples_leaf": 20,
+      "l2_regularization": 0.0,
+      "max_bins": 255,
+      "early_stopping": false,
+      "random_state": 20261202
+    }
+  },
+  "dataset_path": "C:\\StrawHatLab\\Intelligent Pricing and Promotion Effectiveness System\\data\\retail_pricing_demand_100k.csv",
+  "dataset_sha256": "157fb1c5788fdda98af6434be42c1c9499dc5e2dd258923cdc99d9370a7b4efa",
+  "model_sha256": "6e8f207fe1a290418fcbcbd2818606d964bf13468cefdb957a40db8c8192df18",
+  "packages": {
+    "python": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]",
+    "pandas": "2.3.3",
+    "numpy": "2.3.5",
+    "scikit_learn": "1.7.2"
+  }
+}
