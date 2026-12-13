@@ -22,7 +22,6 @@ desktop.ini
 *.swo
 *~
 
-# Unlicensed / duplicate reference & dataset files (do not publish until licensed)
-data/retail_pricing_demand_100k.csv
+# Unlicensed / duplicate reference files (do not publish)
 references/capstone_evaluation.pdf
 references/PRISM-Retail-Category-Showcase.mp4
