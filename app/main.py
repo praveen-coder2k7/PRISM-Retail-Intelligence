@@ -1,9 +1,25 @@
+import os
+
 from fastapi import FastAPI, HTTPException, Query
+from fastapi.middleware.cors import CORSMiddleware
 
 from app.schemas import ForecastResponse, HealthResponse, MetricsResponse
 from app.services.model_service import LABEL, ORIGIN, ModelService
 
+
+def _allowed_origins() -> list[str]:
+    raw = os.getenv("ALLOWED_ORIGINS", "")
+    origins = [origin.strip().rstrip("/") for origin in raw.split(",") if origin.strip()]
+    return origins or ["http://localhost:5173", "http://127.0.0.1:5173"]
+
+
 app = FastAPI(title="Intelligent Pricing & Promotion Effectiveness API", version="0.1.0")
+app.add_middleware(
+    CORSMiddleware,
+    allow_origins=_allowed_origins(),
+    allow_methods=["GET", "OPTIONS"],
+    allow_headers=["*"],
+)
 service = ModelService()
 
 

@@ -80,6 +80,8 @@ class ModelService:
         return {"label": "Descriptive validation-period business intelligence", "period": ["2026-01-01", "2026-03-18"], "pricing": {"base_price_mean": float(frame["base_price"].mean()), "current_price_mean": float(frame["current_price"].mean()), "discount_pct_mean": float(frame["discount_pct"].mean()), "price_change_pct_mean": float(frame["price_change_pct"].mean())}, "promotion_type": summary("promotion_type"), "category": summary("category"), "channel": summary("channel"), "limitations": ["Descriptive associations only, not causal promotion uplift", "Revenue is not profit and no cost or margin field is available", "Dataset analytics are bounded through the validation period"]}
 
     def get_products(self, category: str | None = None, brand: str | None = None, region: str | None = None, channel: str | None = None, limit: int = 100) -> dict[str, Any]:
+        if not DATASET_PATH.is_file():
+            raise RuntimeError(f"Dataset unavailable: {DATASET_PATH}")
         columns = ["product_id", "brand", "category", "region", "channel", "current_price", "discount_pct", "units_sold"]
         frame = pd.read_csv(DATASET_PATH, usecols=columns)
         for column, value in (("category", category), ("brand", brand), ("region", region), ("channel", channel)):
