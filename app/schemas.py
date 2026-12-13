@@ -32,6 +32,25 @@ class ForecastResponse(BaseModel):
     forecast_origin: date
     rows: list[ForecastRow]
     count: int
+    total_count: int
+    limit: int
+    offset: int
+
+
+class ForecastSummaryDay(BaseModel):
+    date: date
+    horizon_day: int = Field(ge=1, le=14)
+    actual: float
+    hgb: float
+
+
+class ForecastSummaryResponse(BaseModel):
+    label: str
+    forecast_origin: date
+    total_rows: int
+    unique_products: int
+    channel_counts: dict[str, int]
+    days: list[ForecastSummaryDay]
 
 
 class MetricsResponse(BaseModel):

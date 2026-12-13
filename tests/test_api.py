@@ -57,6 +57,50 @@ class ApiTests(unittest.TestCase):
         blocked = self.client.get("/api/health", headers={"Origin": "https://untrusted.example"})
         self.assertIsNone(blocked.headers.get("access-control-allow-origin"))
 
+    def test_forecast_summary_returns_14_days_and_supports_filters(self):
+        summary = self.client.get("/api/forecast/summary")
+        self.assertEqual(summary.status_code, 200)
+        payload = summary.json()
+        self.assertEqual(payload["forecast_origin"], "2026-03-04")
+        self.assertEqual(payload["total_rows"], 26880)
+        self.assertEqual(payload["unique_products"], 640)
+        self.assertEqual(len(payload["days"]), 14)
+        self.assertEqual(payload["days"][0]["date"], "2026-03-05")
+        self.assertEqual(payload["days"][-1]["date"], "2026-03-18")
+        self.assertEqual(set(payload["channel_counts"].keys()), {"app", "mobile", "web"})
+
+        filtered = self.client.get("/api/forecast/summary", params={"product_id": "P1001", "region": "US"})
+        self.assertEqual(filtered.status_code, 200)
+        self.assertEqual(len(filtered.json()["days"]), 14)
+        self.assertEqual(filtered.json()["unique_products"], 1)
+
+    def test_forecast_pagination_and_gzip_compression(self):
+        page = self.client.get("/api/forecast", params={"limit": 25, "offset": 10})
+        self.assertEqual(page.status_code, 200)
+        data = page.json()
+        self.assertEqual(data["count"], 25)
+        self.assertEqual(data["total_count"], 26880)
+        self.assertEqual(data["limit"], 25)
+        self.assertEqual(data["offset"], 10)
+
+        gzipped = self.client.get("/api/metrics", headers={"Accept-Encoding": "gzip"})
+        self.assertEqual(gzipped.status_code, 200)
+        self.assertEqual(gzipped.headers.get("content-encoding"), "gzip")
+
+    def test_dataset_and_bi_caching_reads_csv_once(self):
+        service = model_service.ModelService()
+        real_read_csv = model_service.pd.read_csv
+        with patch.object(model_service.pd, "read_csv", wraps=real_read_csv) as mock_read:
+            bi1 = service.get_business_intelligence()
+            bi2 = service.get_business_intelligence()
+            prod1 = service.get_products(category="Shoes", limit=10)
+            prod2 = service.get_products(brand="Nike", region="US", limit=10)
+            self.assertEqual(mock_read.call_count, 1)
+            self.assertEqual(bi1, bi2)
+            self.assertEqual(len(bi1["category"]), 8)
+            self.assertEqual(prod1["categories"], ["Shoes"])
+            self.assertLessEqual(len(prod2["rows"]), 10)
+
 
 if __name__ == "__main__":
     unittest.main()

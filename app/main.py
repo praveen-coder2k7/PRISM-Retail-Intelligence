@@ -2,8 +2,9 @@ import os
 
 from fastapi import FastAPI, HTTPException, Query
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.middleware.gzip import GZipMiddleware
 
-from app.schemas import ForecastResponse, HealthResponse, MetricsResponse
+from app.schemas import ForecastResponse, ForecastSummaryResponse, HealthResponse, MetricsResponse
 from app.services.model_service import LABEL, ORIGIN, ModelService
 
 
@@ -20,6 +21,7 @@ app.add_middleware(
     allow_methods=["GET", "OPTIONS"],
     allow_headers=["*"],
 )
+app.add_middleware(GZipMiddleware, minimum_size=1000)
 service = ModelService()
 
 
@@ -36,20 +38,45 @@ def metrics() -> MetricsResponse:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
 
 
+@app.get("/api/forecast/summary", response_model=ForecastSummaryResponse)
+def forecast_summary(
+    date: str | None = Query(default=None, description="Optional validation date YYYY-MM-DD"),
+    product_id: str | None = None,
+    region: str | None = None,
+    channel: str | None = None,
+) -> ForecastSummaryResponse:
+    try:
+        return service.get_forecast_summary(date, product_id, region, channel)
+    except ValueError as exc:
+        raise HTTPException(status_code=400, detail=str(exc)) from exc
+    except RuntimeError as exc:
+        raise HTTPException(status_code=503, detail=str(exc)) from exc
+
+
 @app.get("/api/forecast", response_model=ForecastResponse)
 def forecast(
     date: str | None = Query(default=None, description="Optional validation date YYYY-MM-DD"),
     product_id: str | None = None,
     region: str | None = None,
     channel: str | None = None,
+    limit: int = Query(default=500, ge=1, le=26880),
+    offset: int = Query(default=0, ge=0),
 ) -> ForecastResponse:
     try:
-        rows = service.get_forecast(date, product_id, region, channel)
+        rows, total_count = service.get_forecast(date, product_id, region, channel, limit, offset)
     except ValueError as exc:
         raise HTTPException(status_code=400, detail=str(exc)) from exc
     except RuntimeError as exc:
         raise HTTPException(status_code=503, detail=str(exc)) from exc
-    return ForecastResponse(label=LABEL, forecast_origin=ORIGIN, rows=rows, count=len(rows))
+    return ForecastResponse(
+        label=LABEL,
+        forecast_origin=ORIGIN,
+        rows=rows,
+        count=len(rows),
+        total_count=total_count,
+        limit=limit,
+        offset=offset,
+    )
 
 
 @app.get("/api/business-intelligence")
